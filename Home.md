@@ -15,7 +15,7 @@
 * View articles with comments.
 
 ### Lessons Learned
-* Preparation is important. Good start: Organization, thorough planning, setting daily goals, testing.
+* Preparation is important. _Good start: Organization, thorough planning, setting daily goals, testing._
 * Collaboration crucial to meet goals and individual confidence. _Great Teamwork: Splitting tasks, coordinating git._
 * Levity and flexibility keeps the team jelly, manage stress. _Great Team building: Margaret's coffee, Vikash's memes and forward looking ideas, Tani's cookies and high work ethic to push design, Kay's helping walk through app changes and how they work,Snack runs etc_
 * Lots of learning on the fly, managing time for it so it doesn't impede prgress. _Improve Troubleshooting: Sometimes underestimated time to troubleshoot. Know when to move on._
