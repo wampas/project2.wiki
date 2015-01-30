@@ -15,10 +15,11 @@
 * View articles with comments.
 
 ### Lessons Learned
-* Good start: Organization, thorough planning, testing.
-* Great Teamwork: Splitting tasks, coordinating git.
-* Great Team building: Margaret's coffee, Vikash's memes and forward looking ideas, Tani's cookies and high work ethic to push design, Kay's helping walk through app changes and how they work,Snack runs etc
-* Improve Troubleshooting: Sometimes underestimated time to troubleshoot. Know when to move on.
-* Unprepared for Git collaboration: Wanted more classroom practice with git in group environment.
-* Unable to take advantage of UX in short time frame.
+* Preparation is important. Good start: Organization, thorough planning, setting daily goals, testing.
+* Collaboration crucial to meet goals and individual confidence. _Great Teamwork: Splitting tasks, coordinating git._
+* Levity and flexibility keeps the team jelly, manage stress. _Great Team building: Margaret's coffee, Vikash's memes and forward looking ideas, Tani's cookies and high work ethic to push design, Kay's helping walk through app changes and how they work,Snack runs etc_
+* Lots of learning on the fly, managing time for it so it doesn't impede prgress. _Improve Troubleshooting: Sometimes underestimated time to troubleshoot. Know when to move on._
+* Tools are what keeps the machine running. _Unprepared for Git collaboration: Wanted more classroom practice with git in group environment._
+* Outside help is cool. _Unable to take advantage of UX in short time frame._
+* Collaborating with other teams. _They have often solved problems we were facing, good source of information to keep us moving._
 
